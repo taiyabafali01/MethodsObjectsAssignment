@@ -1,0 +1,14 @@
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\bin\Debug\net10.0\MethodsObjectsAssignment.exe
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\bin\Debug\net10.0\MethodsObjectsAssignment.deps.json
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\bin\Debug\net10.0\MethodsObjectsAssignment.runtimeconfig.json
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\bin\Debug\net10.0\MethodsObjectsAssignment.dll
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\bin\Debug\net10.0\MethodsObjectsAssignment.pdb
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\obj\Debug\net10.0\MethodsObjectsAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\obj\Debug\net10.0\MethodsObjectsAssignment.AssemblyInfoInputs.cache
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\obj\Debug\net10.0\MethodsObjectsAssignment.AssemblyInfo.cs
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\obj\Debug\net10.0\MethodsObjectsAssignment.csproj.CoreCompileInputs.cache
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\obj\Debug\net10.0\MethodsObjectsAssignment.dll
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\obj\Debug\net10.0\refint\MethodsObjectsAssignment.dll
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\obj\Debug\net10.0\MethodsObjectsAssignment.pdb
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\obj\Debug\net10.0\MethodsObjectsAssignment.genruntimeconfig.cache
+C:\Users\taiya\OneDrive\Documents\GitHub\MethodsObjectsAssignment\obj\Debug\net10.0\ref\MethodsObjectsAssignment.dll
